@@ -1,0 +1,81 @@
+{
+  "chat_id": -1004374924957,
+  "chat_title": "",
+  "welcome": {
+    "enabled": true,
+    "text": "👋 नमस्ते {mention}! **{chat_title}** में आपका स्वागत है!"
+  },
+  "anti_edit": {
+    "enabled": true,
+    "warn_text": "✏️ {mention}, इस ग्रुप में मैसेज एडिट करना मना है!"
+  },
+  "anti_abuse": {
+    "enabled": true,
+    "admin_bypass": true,
+    "bad_words": [],
+    "warn_text": "🚫 {mention}, गाली-गलौज का उपयोग प्रतिबंधित है!",
+    "rules": {
+      "3": "1m",
+      "6": "2m",
+      "9": "24h"
+    }
+  },
+  "anti_sticker": {
+    "enabled": true,
+    "ai_scan": true,
+    "ai_scan_photos": true,
+    "blocked_sets": [],
+    "warn_text": "🔞 {mention}, इस ग्रुप में 18+ स्टिकर/मीडिया भेजना प्रतिबंधित है!",
+    "photo_warn_text": "🔞 {mention}, इस ग्रुप में 18+ फोटो/मीडिया भेजना प्रतिबंधित है!"
+  },
+  "service_cleaner": {
+    "clean_join_leave": true,
+    "clean_vc": true,
+    "goodbye_enabled": true,
+    "goodbye_text": "👋 अलविदा {name}! फिर मिलेंगे।",
+    "vc_start_enabled": true,
+    "vc_start_text": "🎙️ Voice Chat शुरू हो गई है! सभी आएं।",
+    "vc_end_enabled": true,
+    "vc_end_text": "🏁 Voice Chat समाप्त हो गई है।"
+  },
+  "anti_link": {
+    "enabled": true,
+    "mode": 1,
+    "warn_text": "🔗 {mention}, इस ग्रुप में लिंक शेयर करना मना है!",
+    "whitelist": []
+  },
+  "tagging": {
+    "enabled": true
+  },
+  "anti_dm_bio": {
+    "dm_enabled": true,
+    "dm_mode": 2,
+    "dm_warn_text": "📩 {mention}, ग्रुप में DM/PM माँगना प्रतिबंधित है!",
+    "bio_enabled": true,
+    "bio_mode": "warn",
+    "bio_warn_text": "🔍 {mention}, अपने बायो से लिंक हटाएं!"
+  },
+  "anti_flood": {
+    "enabled": true,
+    "max_messages": 20,
+    "window_seconds": 60,
+    "warn_text": "⚡ {mention}, स्पैम करना बंद करें!"
+  },
+  "user_tracker": {
+    "enabled": true,
+    "track": [
+      "name",
+      "username",
+      "dp"
+    ]
+  },
+  "night_mode": {
+    "active": false,
+    "auto_schedule": {
+      "start": "",
+      "end": "",
+      "timezone": "IST"
+    },
+    "night_msg": "🌙 ग्रुप में अभी नाइट मोड सक्रिय है। सुबह एडमिन आने पर चैट खुलेगी।"
+  }
+}

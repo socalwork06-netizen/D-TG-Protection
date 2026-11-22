@@ -1,0 +1,11 @@
+{
+  "chat_id": -1004330852221,
+  "chat_title": "music testing",
+  "welcome": {
+    "enabled": true,
+    "group_text": "Welcome, <a href='tg://user?id={user_id}'>{name}</a>! 👋"
+  },
+  "abuse_filter": {
+    "enabled": true
+  }
+}
